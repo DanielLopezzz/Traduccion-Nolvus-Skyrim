@@ -211,7 +211,9 @@ Cada cohorte exportó 500 campos nuevos. En conjunto hubo 2.125 segmentos, 386 s
 
 Se cotejaron 12 campos por cohorte y se conciliaron las retenciones mediante los recibos, el glosario y los registros relacionados. Los ajustes alinearon nombres entre tomos y hechizos y entre textos y marcadores del mapa. También se comprobaron las iniciales ilustradas y los controles de formato. Wyrmstooth recuperó cinco campos de respuestas conciliadas que la QA había retenido por diferencias de grafía. El ZIP integrado de Midwood Isle conserva 530 campos anteriores y añade los 500 de la ola. El glosario y la memoria aprobada permanecen fuera de la edición provisional.
 
-Se verificaron los manifiestos y hashes de los ZIP. Los 386 recibos reales se reprodujeron en una copia de la cartera con cero reenvíos y sin variación del saldo. Pasaron 79 pruebas focalizadas. El coste observado fue **US$0,06823 por 1.000 campos** para estos tipos y longitudes. La ola excluyó diálogos y la comprobación en juego sigue pendiente. [Comprobación y reversión](GUIA_DE_USO.md#comprobar-los-zip-de-la-primera-ola).
+Se verificaron los manifiestos y hashes de los ZIP. Los 386 recibos reales se reprodujeron en una copia de la cartera con cero reenvíos y sin variación del saldo. Pasaron 79 pruebas focalizadas. El coste observado fue **US$0,06823 por 1.000 campos** para estos tipos y longitudes. La ola excluyó diálogos. [Comprobación y reversión](GUIA_DE_USO.md#comprobar-los-zip-de-la-primera-ola).
+
+El usuario confirmó el HUD, los libros y la Carta de Drakus hasta la búsqueda del capitán de Soledad en Midwood Isle. En Falskaar confirmó el título, la descripción y el objetivo de la misión inicial. En Apocalypse confirmó el nombre Chisporroteo. Su descripción sigue en inglés porque el campo `SPEL DESC` está vacío y los campos `MGEF DNAM` vinculados quedaron fuera del manifiesto. En Wyrmstooth se confirmó la legibilidad de la guía y se ajustó «ruinas derruidas» para expresar que la fortaleza se desmorona. La revisión del ZIP de Wyrmstooth cambió un solo campo, se verificó offline y queda pendiente de lectura en juego.
 
 ## Compatibilidad y exportación auditadas el 11 de noviembre
 
