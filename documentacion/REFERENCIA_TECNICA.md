@@ -4,7 +4,34 @@ Corte documental **2026-12-29**. Resume lo vigente sin sustituir los contratos d
 
 ## Migración de Ultra 6.0.23
 
-### Instalación e identidad
+### Verificación posterior a la activación de DSD
+
+El perfil seleccionado coincide con la proyección en los 3.649 archivos, su SHA-256 y orden. Las 286 entradas heredadas, incluidas 158 SREX, ya no figuran en las dos listas. Survival Mode coincide con el archivo físico y se resolvieron las dependencias de los 500 plugins antes excluidos. Se verificaron 122 BSA, la DLL ganadora de DSD y la ausencia de tablas DSD activas en conflicto. La carga de la DLL en ejecución queda pendiente.
+
+Se comprobaron 48.384 identidades y la regeneración exacta de los 99 archivos previos. La segunda revisión cotejó 1.552 retenciones con sus recibos y corrigió 78 campos, liberando otros 191 sin cambios. Se usaron enlaces libro–hechizo, términos acotados por plugin y EditorID, negaciones y texturas iniciales disponibles. Se conservaron el glosario de 109 entradas y la QA de familia.
+
+| Motivo previo | Recuperados ahora | Quedan |
+|---|---:|---:|
+| Dependencia de familia | 195 | 632 |
+| Terminología o referencia | 68 | 452 |
+| Inicial ilustrada | 2 | 115 |
+| Fidelidad, cifras u ortografía | 4 | 52 |
+| Estructura | 0 | 11 |
+| Sin candidata íntegra | 0 | 21 |
+
+El ZIP vigente reúne 109 archivos con 20.905 destinos DSD y 1.047 inline. Se compararon los destinos DSD por identidad y texto y las copias inline por bytes contra una reconstrucción desde los ganadores. SHA-256 `3a1b65641de3d8c3399c1bd612c66caeae314d5ff82fd17147e70dbb255c39ec`.
+
+La TM maestra consultada tiene cero filas. Las revisiones de piloto y las exportaciones conservan sus propias evidencias. Un índice aislado permite recuperar las 21.952 candidatas por versión, identidad, original y contexto. Excluye incidencias y títulos contradictorios. La QA se mantiene al reutilizar y nada pasa automáticamente a la TM aprobada.
+
+Pasaron 438 pruebas. La simulación recorrió 2.094 solicitudes Luna y 18 Sol sin HTTP. Reanudar la cohorte 3 produjo cero envíos adicionales. El evaluador alterna prioridad entre discrepancias semánticas y controles independientes sin alertas, con límite por cohorte. Las reservas históricas de US$0,00249593 y US$0,010256 siguen separadas de los cargos confirmados.
+
+### Preselección de diálogos sin gasto
+
+Se agruparon 2.717 temas de Falskaar (3.348 campos), Midwood Isle (2.900) y Wyrmstooth (2.886). Se aislaron nueve campos de parches externos. Hay 7.812 subtítulos y 1.322 opciones. 4.658 campos tienen indicio de hablante y 3.792 tienen misión vinculada. Se aprovecharon 93 títulos de pilotos como referencias posibles para 1.918 campos. Una referencia de hablante no acredita por sí sola personalidad ni interlocutor.
+
+El contrato de diálogo v1 separa roles y alternativas y conserva las instrucciones selladas de producción. Se probaron ediciones sintéticas en memoria sobre los tres pilotos. Las copias resultaron idénticas a reconstruir diarios y cambios juntos desde los originales. Se conserva el audio y queda pendiente verificar selección, respuesta, escenas y silencios de DBVO. La estimación preliminar reserva US$3,595209 para 2.085 solicitudes Luna y propone hasta US$0,18 para Sol. No hay permiso de ejecución para esta preselección.
+
+### Primera migración aislada, antecedente
 
 El perfil Nolvus Awakening usa Ultra, Skyrim 1.5.97, SKSE 2.0.20, MO2 2.5.2 y Dragonborn Voice Over 2.0.1.5. El listado incluye 3.703 mods activos y 3.934 nombres de plugin habilitados. Se resolvieron 3.648 archivos. De las 286 entradas restantes, 158 contienen SREX. La lista escribe `ccqrdsse001-SurvivalMode.esl`, mientras que el archivo y Skyrim.ccc identifican `ccqdrsse001-SurvivalMode.esl`. La lectura literal deja 500 dependientes directos o indirectos fuera del conjunto verificable.
 
@@ -12,7 +39,7 @@ El perfil aislado preservó el orden relativo de los archivos disponibles, usó 
 
 Los campos ganadores pasaron de 352.023 a 352.025. Cambió el ganador de 54 campos y el original de tres de ellos. Se sumaron dos campos, uno en un registro textual nuevo. No desaparecieron identidades textuales ni se detectaron cambios de EditorID en campos comparables. Las 57.200 correspondencias oficiales se conservaron. El análisis cubre los subregistros extraíbles y sus referencias de contexto, con alcance parcial para referencias internas de scripts y registros sin texto.
 
-### Traducciones y recuperación
+### Traducciones y recuperación del primer corte
 
 La comparación exige propietario, FormID local, tipo de registro, subregistro, ordinal, fuente, EditorID, índices y contexto. Se vincula cada destino al ganador actual. De 20.343 textos exportados, 20.300 conservaron fuente y plugin idénticos, 27 conservaron su destino en un archivo actualizado y 16 de 3DNPC pasaron al parche Orphan Rock. Se reconstruyeron las diez copias inline desde los originales de 6.0.23. El acumulativo contiene 20.669 entradas DSD y 1.014 inline, incluidos los 1.000 textos de Apocalypse. Se verificaron destinos, contenido, hashes y lectura del ZIP. SHA-256 `1e35de20d51b93b96ef0ec3c69c4e016419fcc37baa928f5ea6188765a54e325`.
 
@@ -31,7 +58,7 @@ De los 21 últimos, un título ya tiene propuesta local y espera el cuerpo del l
 
 Se comprobaron por separado Midwood Isle (1.030), Falskaar (500), Wyrmstooth (500), Remiel y Mysticism (719), OCPA (44 claves) y Moon and Star (800, incluido un marcador fuera del inventario general). En Moon and Star se reconstruyeron tres campos inline del parche DLC actualizado y se verificó otro campo DSD. La compatibilidad en partida de la nueva combinación continúa pendiente.
 
-### Ejecución propuesta
+### Ola autorizada pendiente de saldo
 
 | Alcance | Campos | Solicitudes Luna | Reserva Luna USD | Límite Sol USD |
 |---|---:|---:|---:|---:|
@@ -40,7 +67,7 @@ Se comprobaron por separado Midwood Isle (1.030), Falskaar (500), Wyrmstooth (50
 | Cohortes 5 a 20 | 22.520 | 1.746 | 5,279800 | 0,32 |
 | Total | 25.149 | 2.094 | 6,235296 | 0,36 |
 
-Plan B conserva 11.839 familias de 52 orígenes. Tras las cohortes pendientes, el orden prioriza misiones, documentos, magia y equipo. Las 2.890 solicitudes históricas de Luna costaron US$1,334434 por 22.235 campos. Extrapolar ese promedio da US$1,51 para Luna. La reserva usa el tamaño de cada solicitud y su salida máxima. Sol 6.2 queda condicionado a riesgo semántico, con hasta US$0,02 por cohorte. Se conserva Sol 6.1 para reproducir planes antiguos. [Tarifa de Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) · [Tarifa de Sol 6.2](https://developers.openai.com/api/docs/models/gpt-6.2-sol).
+Plan B conserva 11.839 familias de 52 orígenes. Tras las cohortes pendientes, el orden prioriza misiones, documentos, magia y equipo. Las 2.890 solicitudes históricas de Luna costaron US$1,334434 por 22.235 campos. Extrapolar ese promedio da US$1,51 para Luna. La reserva usa el tamaño de cada solicitud y su salida máxima. Sol 6.2 combina riesgo semántico con muestreo independiente, con hasta US$0,02 por cohorte. Se conserva Sol 6.1 para reproducir planes antiguos. [Tarifa de Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) · [Tarifa de Sol 6.2](https://developers.openai.com/api/docs/models/gpt-6.2-sol).
 
 El inventario deja 22.654 DIAL y 124.901 INFO clasificados como pendientes. Antes de empaquetar diálogos se descontarán los pilotos por identidad y se agruparán escenas por misión, tema, interlocutor y respuesta. Separar las opciones DIAL/FULL e INFO/RNAM de los subtítulos INFO/NAM1 permite conservar ordinales, condiciones y audio original. Las opciones dependientes de DBVO requieren verificar la selección y la respuesta en el clon. Se admite silencio del protagonista. Una escena con alias, interlocutor o ruta de voz dudosos se retiene por separado.
 

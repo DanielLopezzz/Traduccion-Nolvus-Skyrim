@@ -4,9 +4,9 @@ Actualizado el **2026-12-29**. Índice de hechos cerrados y decisiones sustituid
 
 ## Cambio de Ultra 6.0.22 a 6.0.23, 2026-12-29
 
-El corte de noviembre se conserva como referencia. Se migró el acumulativo en una proyección aislada, se reconstruyó el parche DLC de Moon and Star y se prepararon las cohortes 3 a 20. El perfil real requiere conciliación antes de ejecutar o instalar. [Resultados de la migración](REFERENCIA_TECNICA.md#migración-de-ultra-6023).
+Se preservó el corte de noviembre y se reconstruyó el parche DLC de Moon and Star. La primera migración en proyección aislada recuperó 340 campos. Tras habilitar DSD, el perfil real confirmó los ganadores y se recuperaron otros 269 mediante recibos y relaciones entre registros. [Evidencia y límites](REFERENCIA_TECNICA.md#migración-de-ultra-6023).
 
-La revisión de GitHub encontró 28 PR abiertas entre la #6 y la #33. La rama de la #33 adelantaba a main en 51 commits. Para consolidar, revisar las ramas independientes #6 y #10, la pareja #7 y #8 y la cadena que parte de #9 y continúa con #11 a #33. Comparar cada cambio con main antes de integrar, preservar las ramas y detener cualquier integración con conflicto. La documentación vigente se mantiene en los cuatro archivos canónicos.
+La consolidación documental reúne las PR #6 a #34. La rama de la #34 contiene la cadena que parte de la #9. Se incorporaron las historias independientes de la [#6](https://github.com/DanielLopezzz/Traduccion-Nolvus-Skyrim/pull/6), [#7 y #8](https://github.com/DanielLopezzz/Traduccion-Nolvus-Skyrim/pull/8) y [#10](https://github.com/DanielLopezzz/Traduccion-Nolvus-Skyrim/pull/10). Se conservaron los informes de fase y la versión de diciembre de las cuatro páginas canónicas en los solapamientos. Los textos anteriores siguen accesibles en su historial.
 
 ## Conciliación posterior a la cohorte 2, 2026-11-29
 

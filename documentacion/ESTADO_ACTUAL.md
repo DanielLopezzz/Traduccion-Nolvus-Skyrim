@@ -2,15 +2,17 @@
 
 Verificado el **2026-12-29**. [Uso](GUIA_DE_USO.md) · [Reglas y arquitectura](REFERENCIA_TECNICA.md) · [Histórico](HISTORICO.md).
 
-## Ultra 6.0.23, migración del 29 de diciembre de 2026
+## Ultra 6.0.23 · perfil efectivo y continuidad
 
-**La migración está verificada en una copia aislada. La instalación y el gasto siguen bloqueados.** El perfil Nolvus Awakening declara 286 plugins sin archivo resuelto y deja fuera de la lista activa a Dynamic String Distributor. El API Lock está activo. [Condiciones para continuar](GUIA_DE_USO.md#reanudar-ultra-6023).
+**DSD habilitado y 3.649 plugins resueltos.** El perfil real coincide en orden y contenido con la proyección. Se verificaron los maestros y el acumulativo sin instalar archivos. La comprobación dentro de Skyrim queda aplazada.
 
-Se conservaron los **20.343** campos exportados de producción y se recuperaron **340** de los 1.892 pendientes. El acumulativo alcanza **20.683 de 22.235** (93,02 %). Quedan **1.552** retenidos. El ZIP incluye además 1.000 campos de Apocalypse ya traducidos antes de producción.
+La producción conserva **20.952 de 22.235 campos** (94,23 %). Se recuperaron 340 en la migración y 269 en esta revisión. Quedan **1.283** retenidos. El ZIP provisional suma **21.952 campos** al incluir los 1.000 anteriores de Apocalypse.
 
-Al unir el acumulativo y los pilotos cotejados se contabilizan **25.231 campos distintos** de los 352.025 observados en la proyección de plugins (7,17 %). Las tablas oficiales aportan otras 57.200 correspondencias, para un total de 82.431 (23,42 %). Esta proporción mide disponibilidad de textos en el inventario analizado. La cobertura efectiva en juego queda por verificar. Se cuentan aparte un marcador de mapa y 44 claves de OCPA.
+Al descontar solapamientos entre el acumulativo y los pilotos hay **25.500 campos propios de 352.025** (7,24 %). Las 57.200 correspondencias oficiales llevan la disponibilidad a 82.700 (23,49 %). Se contabilizan aparte un marcador y 44 claves de OCPA. Estas cifras miden cobertura de inventario, pendiente de validación en juego.
 
-Quedaron preparados **25.149 campos** en 18 cohortes, con un tope propuesto de **US$6,595296**. Se incluyen las cohortes 3 y 4. La ejecución queda pendiente de validar el perfil definitivo y obtener autorización expresa. [Inventario, presupuesto y pruebas](REFERENCIA_TECNICA.md#migración-de-ultra-6023).
+**Cohortes 3 a 20** · 25.149 campos autorizados hasta US$6,595296. Las 18 pasaron en simulación. Cero ejecuciones facturables en este corte y API Lock activo. El saldo disponible sigue sin confirmar. [Procedimiento](GUIA_DE_USO.md#reanudar-ultra-6023) · [Controles y presupuestos](REFERENCIA_TECNICA.md#migración-de-ultra-6023).
+
+Se preseleccionaron 19.624 campos DSD adicionales de 11.907 familias y, por separado, 9.134 diálogos. Ambos alcances requieren conciliación al cierre de la ola actual y autorización propia.
 
 ## Corte anterior de Ultra 6.0.22
 

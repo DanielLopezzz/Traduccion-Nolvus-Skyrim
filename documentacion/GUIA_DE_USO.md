@@ -4,11 +4,10 @@ Actualizada el **2026-12-29** a partir de los lanzadores, CLI y visor existentes
 
 ## Reanudar Ultra 6.0.23
 
-1. Mantén desactivadas las entregas de 6.0.22 en el perfil de prueba hasta verificar los ganadores. La actualización dejó DSD y cuatro capas de prueba en disco fuera de la lista activa. El ZIP anterior de Moon and Star incluye una copia desactualizada del parche DLC.
-2. Con Skyrim cerrado, comprueba en MO2 un perfil clonado de Ultra. Revisa las entradas sin archivo y la grafía de Survival Mode contra Skyrim.ccc. Comprueba las opciones del preset antes de recuperar plugins opcionales. La proyección de trabajo sirve para comparar, no para sustituir el orden de carga.
-3. Confirma que el clon carga Dynamic String Distributor y que no superpone las capas antiguas de Apocalypse ni las dos versiones de Moon and Star. Vuelve a resolver el perfil real, los maestros, el orden, los BSA y las tablas activas. Compara las huellas con el plan y regenera los destinos que difieran.
-4. Antes del envío, vincula el perfil comprobado y el nuevo acumulativo al presupuesto autorizado. Usa Luna para traducción y Sol 6.2 solo ante discrepancias semánticas importantes. Conciliar cada recibo antes de reanudar evita repetir envíos de coste incierto.
-5. Tras la verificación, prueba las capas provisionales únicamente en el clon. Para revertir, desactiva las capas de prueba y vuelve al estado limpio de 6.0.23. Conserva los ZIP antiguos para su instalación de origen.
+1. Confirmar saldo suficiente para la reserva autorizada, tarifa, acceso a los modelos y vigencia de las huellas del perfil y los destinos. Mantener el bloqueo fuera de las solicitudes vinculadas a esta ola.
+2. Partir del acumulativo de 21.952 campos. Conciliar cada recibo con el libro económico y verificar el ZIP anterior antes de avanzar. Detener envíos ante consumo incierto, cambios de perfil, pérdida de identidad o de integridad. Nunca reenviar por suposición.
+3. Mantener aparte la recuperación de fragmentos, las preselecciones siguientes y las capas de prueba antiguas. No superponer el acumulativo con sus predecesores ni con otra copia del mismo plugin.
+4. Se aplazan las pruebas en Skyrim. Cuando se retomen, usar un clon limpio de Ultra, verificar la carga efectiva de DSD y probar una opción del jugador y su respuesta con DBVO. Para revertir, desactivar la capa provisional y restaurar el estado limpio del clon. Conservar los ZIP de cada versión.
 
 ## Protocolo en Skyrim para Moon and Star
 
