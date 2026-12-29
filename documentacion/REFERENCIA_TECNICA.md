@@ -19,7 +19,9 @@ Se comprobaron 48.384 identidades y la regeneración exacta de los 99 archivos p
 | Estructura | 0 | 11 |
 | Sin candidata íntegra | 0 | 21 |
 
-El ZIP vigente reúne 109 archivos con 20.905 destinos DSD y 1.047 inline. Se compararon los destinos DSD por identidad y texto y las copias inline por bytes contra una reconstrucción desde los ganadores. SHA-256 `3a1b65641de3d8c3399c1bd612c66caeae314d5ff82fd17147e70dbb255c39ec`.
+El ZIP vigente reúne 109 archivos con 20.905 destinos DSD y 1.047 inline. Se compararon los destinos DSD por identidad y texto y las copias inline por bytes contra una reconstrucción desde los ganadores. La revisión final reemplaza los dos ZIP intermedios. SHA-256 `fbfb8096f63f4934dd9f544da260389d60a196ac369a7fa90979ba48d774174d`.
+
+La lectura de las iniciales junto con su texto detectó dos aperturas recuperadas con letra duplicada y tres libros anteriores con el inicio en inglés antes del español. Se verificaron las texturas de sustitución y se conservaron las etiquetas restantes. Los tres cambios sobre traducciones previas quedan vinculados por huella al original y a sus dos versiones en español. La comprobación visual en Skyrim sigue aplazada.
 
 La TM maestra consultada tiene cero filas. Las revisiones de piloto y las exportaciones conservan sus propias evidencias. Un índice aislado permite recuperar las 21.952 candidatas por versión, identidad, original y contexto. Excluye incidencias y títulos contradictorios. La QA se mantiene al reutilizar y nada pasa automáticamente a la TM aprobada.
 
