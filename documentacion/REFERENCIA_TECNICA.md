@@ -1,6 +1,10 @@
 # Reglas y referencia técnica
 
-Corte documental **2026-11-20**. Resume lo vigente sin sustituir los contratos del código. [Estado](ESTADO_ACTUAL.md) · [Uso](GUIA_DE_USO.md) · [Histórico y originales](HISTORICO.md).
+Corte documental **2026-11-29**. Resume lo vigente sin sustituir los contratos del código. [Estado](ESTADO_ACTUAL.md) · [Uso](GUIA_DE_USO.md) · [Histórico y originales](HISTORICO.md).
+
+## Conciliación de las retenciones de Ultra
+
+Se cotejaron registros por origen, FormID y subregistro. La QA distingue el posesivo inglés de una inicial y las variantes de cantidades y nombres en registros comprobados. La revisión añadió **492 campos DSD y 132 inline**. La verificación incluyó **430 pruebas offline**, los enlaces de las cohortes, los sellos y la ausencia de destinos duplicados. [Informe de conciliación](../Fase10_Evolucion_Linguistica/Ultra_Retention_Reconciliation_20261129/README.md).
 
 ## Preparación de Moon and Star
 
