@@ -1,6 +1,10 @@
 # Histórico resumido y acceso a evidencia
 
-Actualizado el **2026-11-27**. Índice de hechos cerrados y decisiones sustituidas. [Estado vigente](ESTADO_ACTUAL.md) · [Uso](GUIA_DE_USO.md) · [Reglas](REFERENCIA_TECNICA.md).
+Actualizado el **2026-11-29**. Índice de hechos cerrados y decisiones sustituidas. [Estado vigente](ESTADO_ACTUAL.md) · [Uso](GUIA_DE_USO.md) · [Reglas](REFERENCIA_TECNICA.md).
+
+## Conciliación posterior a la cohorte 2, 2026-11-29
+
+Se cerró el recuento de las PR #30, #31 y #32 y se consolidó el acumulativo para la continuidad de Ultra. Las dos cohortes siguientes quedaron preparadas. [Informe de conciliación](../Fase10_Evolucion_Linguistica/Ultra_Retention_Reconciliation_20261129/README.md).
 
 ## Primera ola ejecutada en Ultra, 2026-11-27
 
