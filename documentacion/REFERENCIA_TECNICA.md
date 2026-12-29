@@ -1,6 +1,50 @@
 # Reglas y referencia técnica
 
-Corte documental **2026-11-29**. Resume lo vigente sin sustituir los contratos del código. [Estado](ESTADO_ACTUAL.md) · [Uso](GUIA_DE_USO.md) · [Histórico y originales](HISTORICO.md).
+Corte documental **2026-12-29**. Resume lo vigente sin sustituir los contratos del código. [Estado](ESTADO_ACTUAL.md) · [Uso](GUIA_DE_USO.md) · [Histórico y originales](HISTORICO.md).
+
+## Migración de Ultra 6.0.23
+
+### Instalación e identidad
+
+El perfil Nolvus Awakening usa Ultra, Skyrim 1.5.97, SKSE 2.0.20, MO2 2.5.2 y Dragonborn Voice Over 2.0.1.5. El listado incluye 3.703 mods activos y 3.934 nombres de plugin habilitados. Se resolvieron 3.648 archivos. De las 286 entradas restantes, 158 contienen SREX. La lista escribe `ccqrdsse001-SurvivalMode.esl`, mientras que el archivo y Skyrim.ccc identifican `ccqdrsse001-SurvivalMode.esl`. La lectura literal deja 500 dependientes directos o indirectos fuera del conjunto verificable.
+
+El perfil aislado preservó el orden relativo de los archivos disponibles, usó el nombre físico de Survival Mode y proyectó DSD con la huella anterior. Se leyeron 3.649 plugins sin errores de maestros ni de tablas y se comprobaron 122 BSA, incluidos los 85 anteriores. De 838 plugins con huella histórica comparable, 12 cambiaron. Los registros del instalador muestran 83 nombres instalados en diciembre, 48 ya presentes en el registro de noviembre y 35 adicionales. Hay 16 nombres antiguos ausentes de la lista actual, incluidos programas y posibles renombrados. Falta la lista completa de prioridades de 6.0.22 para confirmar bajas individuales.
+
+Los campos ganadores pasaron de 352.023 a 352.025. Cambió el ganador de 54 campos y el original de tres de ellos. Se sumaron dos campos, uno en un registro textual nuevo. No desaparecieron identidades textuales ni se detectaron cambios de EditorID en campos comparables. Las 57.200 correspondencias oficiales se conservaron. El análisis cubre los subregistros extraíbles y sus referencias de contexto, con alcance parcial para referencias internas de scripts y registros sin texto.
+
+### Traducciones y recuperación
+
+La comparación exige propietario, FormID local, tipo de registro, subregistro, ordinal, fuente, EditorID, índices y contexto. Se vincula cada destino al ganador actual. De 20.343 textos exportados, 20.300 conservaron fuente y plugin idénticos, 27 conservaron su destino en un archivo actualizado y 16 de 3DNPC pasaron al parche Orphan Rock. Se reconstruyeron las diez copias inline desde los originales de 6.0.23. El acumulativo contiene 20.669 entradas DSD y 1.014 inline, incluidos los 1.000 textos de Apocalypse. Se verificaron destinos, contenido, hashes y lectura del ZIP. SHA-256 `1e35de20d51b93b96ef0ec3c69c4e016419fcc37baa928f5ea6188765a54e325`.
+
+Se reevaluaron los 1.892 casos vigentes con los recibos y el contexto de familia. De los 340 recuperados, 247 conservaron su redacción y 93 recibieron corrección o traducción local. Se corrigió el orden de los alias de una reliquia y su destinatario. En Bruma se distinguieron las espadas físicas de la facción y se validaron pesos con espacio opcional conservando cantidad, unidad y orden. Las decisiones quedan en una capa provisional. La TM maestra consultada carecía de entradas propias aprobadas reutilizables.
+
+| Motivo de noviembre | Recuperados | Pendientes |
+|---|---:|---:|
+| Dependencia de familia | 177 | 827 |
+| Terminología o referencia | 153 | 520 |
+| Inicial ilustrada | 0 | 117 |
+| Fidelidad, cifras u ortografía | 1 | 56 |
+| Estructura | 1 | 11 |
+| Faltaba candidata íntegra | 8 | 21 |
+
+De los 21 últimos, un título ya tiene propuesta local y espera el cuerpo del libro. Para los otros 20 se preservan 81 segmentos y se prevén 22 fragmentos en 15 solicitudes Luna, con reserva separada de US$0,036740. Los recibos parciales requieren QA del documento recompuesto.
+
+Se comprobaron por separado Midwood Isle (1.030), Falskaar (500), Wyrmstooth (500), Remiel y Mysticism (719), OCPA (44 claves) y Moon and Star (800, incluido un marcador fuera del inventario general). En Moon and Star se reconstruyeron tres campos inline del parche DLC actualizado y se verificó otro campo DSD. La compatibilidad en partida de la nueva combinación continúa pendiente.
+
+### Ejecución propuesta
+
+| Alcance | Campos | Solicitudes Luna | Reserva Luna USD | Límite Sol USD |
+|---|---:|---:|---:|---:|
+| Cohorte 3 | 1.296 | 149 | 0,412669 | 0,02 |
+| Cohorte 4 | 1.333 | 199 | 0,542827 | 0,02 |
+| Cohortes 5 a 20 | 22.520 | 1.746 | 5,279800 | 0,32 |
+| Total | 25.149 | 2.094 | 6,235296 | 0,36 |
+
+Plan B conserva 11.839 familias de 52 orígenes. Tras las cohortes pendientes, el orden prioriza misiones, documentos, magia y equipo. Las 2.890 solicitudes históricas de Luna costaron US$1,334434 por 22.235 campos. Extrapolar ese promedio da US$1,51 para Luna. La reserva usa el tamaño de cada solicitud y su salida máxima. Sol 6.2 queda condicionado a riesgo semántico, con hasta US$0,02 por cohorte. Se conserva Sol 6.1 para reproducir planes antiguos. [Tarifa de Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) · [Tarifa de Sol 6.2](https://developers.openai.com/api/docs/models/gpt-6.2-sol).
+
+El inventario deja 22.654 DIAL y 124.901 INFO clasificados como pendientes. Antes de empaquetar diálogos se descontarán los pilotos por identidad y se agruparán escenas por misión, tema, interlocutor y respuesta. Separar las opciones DIAL/FULL e INFO/RNAM de los subtítulos INFO/NAM1 permite conservar ordinales, condiciones y audio original. Las opciones dependientes de DBVO requieren verificar la selección y la respuesta en el clon. Se admite silencio del protagonista. Una escena con alias, interlocutor o ruta de voz dudosos se retiene por separado.
+
+Pasaron 433 pruebas offline. El transporte simulado verificó Sol 6.2, el bloqueo ante cambios del modelo sellado y la reanudación sin llamadas duplicadas. Se corrigió una prueba que elegía la textura por coincidencia con el nombre del directorio. Se comprobaron las familias, las huellas de planes, el ZIP y la ausencia de colisiones de destino entre paquetes. Estas pruebas miden integridad y regresiones concretas. La calidad lingüística global queda fuera de su alcance.
 
 ## Conciliación de las retenciones de Ultra
 
