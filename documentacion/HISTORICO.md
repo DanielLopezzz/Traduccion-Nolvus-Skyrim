@@ -1,6 +1,12 @@
 # Histórico resumido y acceso a evidencia
 
-Actualizado el **2026-11-29**. Índice de hechos cerrados y decisiones sustituidas. [Estado vigente](ESTADO_ACTUAL.md) · [Uso](GUIA_DE_USO.md) · [Reglas](REFERENCIA_TECNICA.md).
+Actualizado el **2026-12-29**. Índice de hechos cerrados y decisiones sustituidas. [Estado vigente](ESTADO_ACTUAL.md) · [Uso](GUIA_DE_USO.md) · [Reglas](REFERENCIA_TECNICA.md).
+
+## Cambio de Ultra 6.0.22 a 6.0.23, 2026-12-29
+
+El corte de noviembre se conserva como referencia. Se migró el acumulativo en una proyección aislada, se reconstruyó el parche DLC de Moon and Star y se prepararon las cohortes 3 a 20. El perfil real requiere conciliación antes de ejecutar o instalar. [Resultados de la migración](REFERENCIA_TECNICA.md#migración-de-ultra-6023).
+
+La revisión de GitHub encontró 28 PR abiertas entre la #6 y la #33. La rama de la #33 adelantaba a main en 51 commits. Para consolidar, revisar las ramas independientes #6 y #10, la pareja #7 y #8 y la cadena que parte de #9 y continúa con #11 a #33. Comparar cada cambio con main antes de integrar, preservar las ramas y detener cualquier integración con conflicto. La documentación vigente se mantiene en los cuatro archivos canónicos.
 
 ## Conciliación posterior a la cohorte 2, 2026-11-29
 
