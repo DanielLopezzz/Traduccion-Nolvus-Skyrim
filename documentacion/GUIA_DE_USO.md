@@ -1,10 +1,14 @@
 # Guía de uso y revisión local
 
-Actualizada el **2026-11-29** a partir de los lanzadores, CLI y visor existentes. [Estado y pendientes](ESTADO_ACTUAL.md) · [Referencia técnica](REFERENCIA_TECNICA.md).
+Actualizada el **2026-12-29** a partir de los lanzadores, CLI y visor existentes. [Estado y pendientes](ESTADO_ACTUAL.md) · [Referencia técnica](REFERENCIA_TECNICA.md).
 
-## Usar y revertir el acumulativo de Ultra
+## Reanudar Ultra 6.0.23
 
-Con Skyrim cerrado, desactiva la capa anterior de producción y activa el acumulativo de conciliación en el perfil clonado de MO2. Conserva el orden de plugins y los paquetes de otros mods. Para revertir, cierra Skyrim, desactiva esa revisión y activa la entrega anterior de la cohorte 2. El informe registra la huella que identifica el ZIP vigente. [Informe de conciliación](../Fase10_Evolucion_Linguistica/Ultra_Retention_Reconciliation_20261129/README.md).
+1. Mantén desactivadas las entregas de 6.0.22 en el perfil de prueba hasta verificar los ganadores. La actualización dejó DSD y cuatro capas de prueba en disco fuera de la lista activa. El ZIP anterior de Moon and Star incluye una copia desactualizada del parche DLC.
+2. Con Skyrim cerrado, comprueba en MO2 un perfil clonado de Ultra. Revisa las entradas sin archivo y la grafía de Survival Mode contra Skyrim.ccc. Comprueba las opciones del preset antes de recuperar plugins opcionales. La proyección de trabajo sirve para comparar, no para sustituir el orden de carga.
+3. Confirma que el clon carga Dynamic String Distributor y que no superpone las capas antiguas de Apocalypse ni las dos versiones de Moon and Star. Vuelve a resolver el perfil real, los maestros, el orden, los BSA y las tablas activas. Compara las huellas con el plan y regenera los destinos que difieran.
+4. Antes del envío, vincula el perfil comprobado y el nuevo acumulativo al presupuesto autorizado. Usa Luna para traducción y Sol 6.2 solo ante discrepancias semánticas importantes. Conciliar cada recibo antes de reanudar evita repetir envíos de coste incierto.
+5. Tras la verificación, prueba las capas provisionales únicamente en el clon. Para revertir, desactiva las capas de prueba y vuelve al estado limpio de 6.0.23. Conserva los ZIP antiguos para su instalación de origen.
 
 ## Protocolo en Skyrim para Moon and Star
 
