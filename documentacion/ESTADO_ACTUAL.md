@@ -1,6 +1,10 @@
 # Estado actual y próximos pasos
 
-Verificado el **2026-11-27**. [Uso](GUIA_DE_USO.md) · [Reglas y arquitectura](REFERENCIA_TECNICA.md) · [Histórico](HISTORICO.md).
+Verificado el **2026-11-29**. [Uso](GUIA_DE_USO.md) · [Reglas y arquitectura](REFERENCIA_TECNICA.md) · [Histórico](HISTORICO.md).
+
+## Conciliación de la producción de Ultra
+
+De las **3.338 retenciones** de las PR #30, #31 y #32, **624 se recuperaron en esta revisión offline** y **1.892 siguen pendientes**. El acumulativo reúne **20.343 de los 22.235 campos** de las tres poblaciones. La recuperación costó **US$0** y el API Lock sigue activo. [Informe de conciliación](../Fase10_Evolucion_Linguistica/Ultra_Retention_Reconciliation_20261129/README.md).
 
 ## Validación en Skyrim y siguiente lote
 
@@ -157,7 +161,7 @@ La coherencia entre registros ya incorpora nombres localizados con identidad/pro
 
 | Orden | Trabajo pendiente | Condición para avanzar |
 |---|---|---|
-| 1 | Completar la cobertura de hechizos en el próximo lote | Incorporar las descripciones de los efectos vinculados a los hechizos seleccionados. Chisporroteo es el caso de referencia. |
+| 1 | Ejecutar la cohorte 3 desde el acumulativo consolidado | Autorización específica para 1.296 campos con una reserva incremental de US$0,432669. |
 | 2 | Aclarar el recibo económico incierto y conservar cuarentenas históricas | Conciliar por separado US$0,00249593 históricos y US$0,010256 del diagnóstico; no liberar reservas ni reenviar por suposición |
 | 3 | Adjudicar las parejas conservadas | Evaluación ciega; distinguir validación mecánica, naturalidad y fidelidad |
 | 4 | Calibrar el juez con casos naturales y discrepancias adjudicadas | Medir detección, falsos avisos, abstenciones, trabajo humano y coste incremental sobre los mismos ejemplos |
