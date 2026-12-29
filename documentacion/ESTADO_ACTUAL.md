@@ -1,10 +1,20 @@
 # Estado actual y próximos pasos
 
-Verificado el **2026-11-29**. [Uso](GUIA_DE_USO.md) · [Reglas y arquitectura](REFERENCIA_TECNICA.md) · [Histórico](HISTORICO.md).
+Verificado el **2026-12-29**. [Uso](GUIA_DE_USO.md) · [Reglas y arquitectura](REFERENCIA_TECNICA.md) · [Histórico](HISTORICO.md).
 
-## Conciliación de la producción de Ultra
+## Ultra 6.0.23, migración del 29 de diciembre de 2026
 
-De las **3.338 retenciones** de las PR #30, #31 y #32, **624 se recuperaron en esta revisión offline** y **1.892 siguen pendientes**. El acumulativo reúne **20.343 de los 22.235 campos** de las tres poblaciones. La recuperación costó **US$0** y el API Lock sigue activo. [Informe de conciliación](../Fase10_Evolucion_Linguistica/Ultra_Retention_Reconciliation_20261129/README.md).
+**La migración está verificada en una copia aislada. La instalación y el gasto siguen bloqueados.** El perfil Nolvus Awakening declara 286 plugins sin archivo resuelto y deja fuera de la lista activa a Dynamic String Distributor. El API Lock está activo. [Condiciones para continuar](GUIA_DE_USO.md#reanudar-ultra-6023).
+
+Se conservaron los **20.343** campos exportados de producción y se recuperaron **340** de los 1.892 pendientes. El acumulativo alcanza **20.683 de 22.235** (93,02 %). Quedan **1.552** retenidos. El ZIP incluye además 1.000 campos de Apocalypse ya traducidos antes de producción.
+
+Al unir el acumulativo y los pilotos cotejados se contabilizan **25.231 campos distintos** de los 352.025 observados en la proyección de plugins (7,17 %). Las tablas oficiales aportan otras 57.200 correspondencias, para un total de 82.431 (23,42 %). Esta proporción mide disponibilidad de textos en el inventario analizado. La cobertura efectiva en juego queda por verificar. Se cuentan aparte un marcador de mapa y 44 claves de OCPA.
+
+Quedaron preparados **25.149 campos** en 18 cohortes, con un tope propuesto de **US$6,595296**. Se incluyen las cohortes 3 y 4. La ejecución queda pendiente de validar el perfil definitivo y obtener autorización expresa. [Inventario, presupuesto y pruebas](REFERENCIA_TECNICA.md#migración-de-ultra-6023).
+
+## Corte anterior de Ultra 6.0.22
+
+De las **3.338 retenciones** de las PR #30, #31 y #32, **624 se recuperaron en esta revisión offline** y **1.892 quedaron pendientes**. El acumulativo reúne **20.343 de los 22.235 campos** de las tres poblaciones. La recuperación costó **US$0** y el API Lock sigue activo. [Informe de conciliación](../Fase10_Evolucion_Linguistica/Ultra_Retention_Reconciliation_20261129/README.md).
 
 ## Validación en Skyrim y siguiente lote
 
@@ -161,7 +171,7 @@ La coherencia entre registros ya incorpora nombres localizados con identidad/pro
 
 | Orden | Trabajo pendiente | Condición para avanzar |
 |---|---|---|
-| 1 | Ejecutar la cohorte 3 desde el acumulativo consolidado | Autorización específica para 1.296 campos con una reserva incremental de US$0,432669. |
+| 1 | Conciliar el perfil Ultra 6.0.23 y verificar DSD | Contrastar los ganadores con la proyección antes de solicitar autorización para enviar la cohorte 3. |
 | 2 | Aclarar el recibo económico incierto y conservar cuarentenas históricas | Conciliar por separado US$0,00249593 históricos y US$0,010256 del diagnóstico; no liberar reservas ni reenviar por suposición |
 | 3 | Adjudicar las parejas conservadas | Evaluación ciega; distinguir validación mecánica, naturalidad y fidelidad |
 | 4 | Calibrar el juez con casos naturales y discrepancias adjudicadas | Medir detección, falsos avisos, abstenciones, trabajo humano y coste incremental sobre los mismos ejemplos |
