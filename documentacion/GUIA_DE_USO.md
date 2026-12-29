@@ -1,6 +1,10 @@
 # Guía de uso y revisión local
 
-Actualizada el **2026-11-27** a partir de los lanzadores, CLI y visor existentes. [Estado y pendientes](ESTADO_ACTUAL.md) · [Referencia técnica](REFERENCIA_TECNICA.md).
+Actualizada el **2026-11-29** a partir de los lanzadores, CLI y visor existentes. [Estado y pendientes](ESTADO_ACTUAL.md) · [Referencia técnica](REFERENCIA_TECNICA.md).
+
+## Usar y revertir el acumulativo de Ultra
+
+Con Skyrim cerrado, desactiva la capa anterior de producción y activa el acumulativo de conciliación en el perfil clonado de MO2. Conserva el orden de plugins y los paquetes de otros mods. Para revertir, cierra Skyrim, desactiva esa revisión y activa la entrega anterior de la cohorte 2. El informe registra la huella que identifica el ZIP vigente. [Informe de conciliación](../Fase10_Evolucion_Linguistica/Ultra_Retention_Reconciliation_20261129/README.md).
 
 ## Protocolo en Skyrim para Moon and Star
 
